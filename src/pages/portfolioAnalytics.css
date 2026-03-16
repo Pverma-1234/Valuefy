@@ -1,0 +1,133 @@
+.analytics-container {
+  padding: 30px;
+  animation: fadeIn 0.3s ease;
+}
+
+.loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  font-size: 1.2rem;
+  color: #6b7280;
+}
+
+.analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.analytics-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.cash-indicator {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 10px 18px;
+  border-radius: 999px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.cash-value {
+  color: var(--accent);
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+.analytics-summary-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card-wrapper {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.summary-card-wrapper:hover {
+  transform: translateY(-3px);
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.analytics-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.analytics-table th {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.analytics-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+
+.analytics-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.analytics-table tbody tr:hover {
+  background: rgba(0,0,0,0.02);
+}
+
+.fund-name-bold {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.drift-val {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Visualization Bar */
+.bar-container-cell {
+  width: 45%;
+  min-width: 250px;
+}
+
+.bar-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alloc-bar {
+  height: 12px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  border-radius: 6px;
+  min-width: 4px; /* Ensure small allocations are visible */
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.alloc-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  min-width: 45px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
